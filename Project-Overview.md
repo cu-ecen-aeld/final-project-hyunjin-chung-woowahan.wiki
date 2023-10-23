@@ -5,6 +5,8 @@ Log is very important in computer engineering, especially on embedded systems, w
 ## Goal
 I want to save the system monitoring data in this project. Because embedded operates the system in a variety of environments, checking and recording the temperature, cpu usage, memory, and the status of peripherals is a great help to analyze the issue. Therefore, I would like to develop this and use it in my other projects in the future.
 
+First, various system monitoring data such as cpu usage, memory usage, amd temperature will be collect and saved in real time. This data will be sent to the specific server.
+
 ## Diagram
 ![Screenshot from 2023-10-23 22-23-39](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/452c01f4-cf31-40eb-9e3f-663e68562500)
 
