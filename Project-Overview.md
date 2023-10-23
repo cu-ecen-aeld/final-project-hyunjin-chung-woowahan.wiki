@@ -18,8 +18,7 @@ Qemu will be used because I have no embedded system board. For qemu, I will use 
 
 # Open Source Projects Used
 In this project, Linux Kernel, Buildroot build environment are the open-source components.
-
-[Buildroot][https://github.com/buildroot/buildroot]
+[Buildroot](https://github.com/buildroot/buildroot)
 
 # Previously Discussed Content
 * The knowledge related to Buildroot build system
