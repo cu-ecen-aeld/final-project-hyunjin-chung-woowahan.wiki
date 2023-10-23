@@ -40,4 +40,4 @@ TBD: Fill in this section for group projects, delete it for individual projects
 TBD: list members. List high level role in the project for each member
 
 # Schedule Page
-\[Schedule Page](https://github.com/users/hyunjin-chung-woowahan/projects/1/views/1?groupedBy%5BcolumnId%5D=62185106)
+[Schedule Page](https://github.com/users/hyunjin-chung-woowahan/projects/1/views/1?groupedBy%5BcolumnId%5D=62185106)
