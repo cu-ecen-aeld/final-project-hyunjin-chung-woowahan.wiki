@@ -8,7 +8,7 @@ I want to save the system monitoring data in this project. Because embedded oper
 First, various system monitoring data such as cpu usage, memory usage, amd temperature will be collect and saved in real time. This data will be sent to the specific server.
 
 ## Diagram
-![image](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/6797198a-0468-4f68-ba85-e17bee205d85)
+![image](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/54f62fcc-804a-4bee-b37e-6bea5a1191dd)
 
 # Target Build System
 buildroot
