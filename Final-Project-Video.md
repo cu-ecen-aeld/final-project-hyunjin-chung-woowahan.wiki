@@ -2,6 +2,7 @@
 Various system monitoring data such as cpu usage, memory usage, disk throughput will be collect and saved in real time. This data will be sent to the specific server. Server saved this data in the specific file. So if issues occur, we can analyze it with this system monitoring data.
 
 # Video Outline
+[Video Link](https://drive.google.com/file/d/1T135uRwhd-QdCiGxmcO_9XrEY3OxOdya/view?usp=drive_link)
 
 The video demonstrates:
 
