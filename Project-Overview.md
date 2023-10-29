@@ -5,7 +5,7 @@ Log is very important in computer engineering, especially on embedded systems, w
 ## Goal
 I want to save the system monitoring data in this project. Because embedded operates the system in a variety of environments, checking and recording the temperature, cpu usage, memory, and the status of peripherals is a great help to analyze the issue. Therefore, I would like to develop this and use it in my other projects in the future.
 
-First, various system monitoring data such as cpu usage, memory usage, amd temperature will be collect and saved in real time. This data will be sent to the specific server.
+Various system monitoring data such as cpu usage, memory usage, amd temperature will be collect and saved in real time. This data will be sent to the specific server. Server saved this data in the specific file. So if issues occur, we can analyze it with this system monitoring data.
 
 ## Diagram
 ![image](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/54f62fcc-804a-4bee-b37e-6bea5a1191dd)
@@ -41,3 +41,15 @@ Buildroot will be hosted at [cu-ecen-aeld/final-project-hyunjin-chung-woowahan](
 
 # Schedule Page
 Shared schedule wiki page located at [Schedule Page](https://github.com/users/hyunjin-chung-woowahan/projects/1/views/1?groupedBy%5BcolumnId%5D=62185106)
+
+# QEMU (Device)
+Also, the system monitoring data are saved in QEMU.
+![Screenshot from 2023-10-29 22-18-34](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/972e4989-e24e-4e53-987b-0b95baa7e3b7)
+
+# HOST (Server)
+Server receive system monitoring data and saved it in this file.
+![Screenshot from 2023-10-29 22-52-14](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/56bafb9c-9ade-4bb0-9ae7-a063efe9ee14)
+
+the saved data is like below.
+
+![Screenshot from 2023-10-29 22-51-39](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/126ab7d6-78b3-4cac-83d0-c3a54ca85202)
