@@ -53,3 +53,6 @@ Server receive system monitoring data and saved it in this file.
 the saved data is like below.
 
 ![Screenshot from 2023-10-29 22-51-39](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/assets/131136080/126ab7d6-78b3-4cac-83d0-c3a54ca85202)
+
+# Demo Video
+[Video Link](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/wiki/Final-Project-Video)
