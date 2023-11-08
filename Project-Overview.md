@@ -56,3 +56,8 @@ the saved data is like below.
 
 # Demo Video
 [Video Link](https://github.com/cu-ecen-aeld/final-project-hyunjin-chung-woowahan/wiki/Final-Project-Video)
+
+# Future Work
+* Use systemd service for system data collector
+* Include to monitor device temperatures
+* Include to collect logs such as syslog or standard output
